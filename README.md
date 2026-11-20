@@ -1,7 +1,7 @@
 # 💫 About Me:
 <img src="https://github.com/faridahmed44/faridahmed44/blob/main/farida-ahmed-banner.svg?raw=true" alt="Farida Ahmed" width="100%" />
 
-<img src="./about-animation.svg" alt="Computer Engineering and AI student at Ain Shams University" />
+<img src="./about-animation.svg" alt="Computer and AI Engineering student at Ain Shams University" />
 
 
 ## 🌐 Socials:
